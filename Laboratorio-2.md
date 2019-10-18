@@ -19,11 +19,11 @@ Para este circuito se utilizó el mismo esquema presentado en el circuito anteri
 
 ## 3. Variación de intensidad de led por medio de potenciómetro.
 
-En la realización de este circuito se utilizo la misma base que los circuitos anteriores pero esta vez agregando un potenciometro como se muestra a continuación.
+En la realización de este circuito se utilizo la misma base que los circuitos anteriores pero esta vez agregando un potenciómetro como se muestra a continuación.
 
 ![](https://github.com/DonVitorio92/Laboratorio-2---Robotica/blob/master/Esquema%203.png)
 
-El potenciometro es un regulador de intensidad manual. En el código se utilizó analogRead, donde el rango de  lectura es de 0 a 1023. En analogWrite se ha de dividir el valor anterior en 4 por la restricción de rango de opracion que este tiene. El codigo propuesto por el grupo de trabajo es el siguiente: [Código 3](https://github.com/DonVitorio92/Laboratorio-2---Robotica/blob/master/C%C3%B3digo%203-Potenciometro)
+El potenciómetro es un regulador de intensidad manual. En el código se utilizó analogRead, donde el rango de  lectura es de 0 a 1023. En analogWrite se ha de dividir el valor anterior en 4 por la restricción de rango de operacion que este tiene. El código propuesto por el grupo de trabajo es el siguiente: [Código 3](https://github.com/DonVitorio92/Laboratorio-2---Robotica/blob/master/C%C3%B3digo%203-Potenciometro)
 
 # Preguntas
 
@@ -40,8 +40,8 @@ La velocidad del reloj es aquella que otorga choques eléctricos para que el pro
 
 ## ¿Que es un oscilador de cristal?
 
-El oscilador de cristal es un componente electrónico capaz de generar una corriente electrica con una frecuencia muy precisa, esta frecuencia puede ser utilizada como reloj en una placa electronica. Cuando sometemos al oscilador de cristal a una determinada tensión el material del oscilador (normalmente un material piezoelectrico como el cuarzo) produce una corriente con una frecuencia determinada y precisa.
-La forma que tiene una frecuencia es con flancos de subida y flancos de bajada, si utilizamos los flancos de subida como contador, podemos entender la función de reloj, por ejemplo,  cada número dado de flancos ascedentes del oscilador el procesador ejecutara un número de instrucciones determinado, junto con otros componentes de la misma placa.
+El oscilador de cristal es un componente electrónico capaz de generar una corriente eléctrica con una frecuencia muy precisa, esta frecuencia puede ser utilizada como reloj en una placa electrónica. Cuando sometemos al oscilador de cristal a una determinada tensión el material del oscilador (normalmente un material piezoelectrico como el cuarzo) produce una corriente con una frecuencia determinada y precisa.
+La forma que tiene una frecuencia es con flancos de subida y flancos de bajada, si utilizamos los flancos de subida como contador, podemos entender la función de reloj, por ejemplo,  cada número dado de flancos ascendentes del oscilador el procesador ejecutara un número de instrucciones determinado, junto con otros componentes de la misma placa.
 
 # Bibliografia
 
