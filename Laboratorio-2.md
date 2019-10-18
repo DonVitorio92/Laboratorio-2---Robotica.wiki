@@ -1,1 +1,2 @@
-Welcome to the Laboratorio-2---Robotica wiki!
+# **Introducción**
+En este informe se dará a conocer la experiencia 2 del laboratorio de robótica. Se describira brevemente los circuitos programados y realizados. Los circuitos propuestos corresponden y se orientan al encendido de un led con un codigo normal. Luego otro codigo con un ciclo for y finalmente integrando un potenciometro. Tambien se repsoderan 3 preguntas dadas por el profesor.
